@@ -1,0 +1,26 @@
+[
+  {
+    "depth": 2,
+    "expected": {
+      "best_target": "T2",
+      "best_value": -1.0
+    },
+    "actual": {
+      "best_target": "T2",
+      "best_value": -1.0
+    },
+    "pass": true
+  },
+  {
+    "depth": 4,
+    "expected": {
+      "best_target": "T3",
+      "best_value": 3.0
+    },
+    "actual": {
+      "best_target": "T3",
+      "best_value": 3.0
+    },
+    "pass": true
+  }
+]

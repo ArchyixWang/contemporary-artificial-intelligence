@@ -1,9 +1,7 @@
 __pycache__/
-*.py[cod]
-.venv/
-venv/
-outputs/
-data/
-*.csv
-*.joblib
-.DS_Store
+*.pyc
+.pytest_cache/
+report/*.docx
+report/page-*.png
+report/report_text.txt
+*.zip
