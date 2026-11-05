@@ -12,5 +12,6 @@ Each assignment is maintained on a separate branch so that its code, dependencie
 | Assignment | Branch | Topic |
 | --- | --- | --- |
 | Experiment 1 | [`experiment-1`](https://github.com/ArchyixWang/contemporary-artificial-intelligence/tree/experiment-1) | TF-IDF text classification with Naive Bayes, logistic regression, and linear SVM |
+| Experiment 2 | [`experiment-2`](https://github.com/ArchyixWang/contemporary-artificial-intelligence/tree/experiment-2) | A*, minimax, alpha-beta pruning, and competitive treasure search |
 
 Additional experiments will be added as new branches.
