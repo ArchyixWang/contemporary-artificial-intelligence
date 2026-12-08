@@ -1,0 +1,16 @@
+{
+  "name": "transformer",
+  "params": 12417290,
+  "train_seconds": 508.41,
+  "best_epoch": 19,
+  "best_val_loss": 2.936254,
+  "src_vocab": 7882,
+  "tgt_vocab": 5898,
+  "bleu1": 55.455,
+  "bleu2": 40.349,
+  "bleu4": 23.032,
+  "rougeL": 60.828,
+  "bertscore_f1": 76.79,
+  "bertscore_precision": 77.067,
+  "bertscore_recall": 76.746
+}

@@ -1,0 +1,102 @@
+{
+  "config": {
+    "model": "rnn",
+    "attention": false,
+    "epochs": 8,
+    "batch_size": 128,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "emb_dim": 256,
+    "hidden_dim": 256,
+    "d_model": 256,
+    "nhead": 4,
+    "layers": 3,
+    "ffn": 512,
+    "dropout": 0.2,
+    "label_smoothing": 0.1,
+    "clip": 1.0,
+    "warmup_steps": 400,
+    "patience": 4,
+    "seed": 42,
+    "max_len": 100,
+    "num_workers": 0
+  },
+  "device": "cuda",
+  "parameters": 8788234,
+  "src_vocab": 7882,
+  "tgt_vocab": 5898,
+  "sizes": {
+    "train": 29000,
+    "validation": 1014,
+    "test": 1000
+  },
+  "best_epoch": 8,
+  "best_val_loss": 3.754209,
+  "train_seconds": 162.54,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 6.68565,
+      "val_loss": 5.08327,
+      "train_ppl": 800.828,
+      "val_ppl": 161.3,
+      "epoch_s": 19.54
+    },
+    {
+      "epoch": 2,
+      "train_loss": 4.76188,
+      "val_loss": 4.39315,
+      "train_ppl": 116.965,
+      "val_ppl": 80.895,
+      "epoch_s": 18.37
+    },
+    {
+      "epoch": 3,
+      "train_loss": 4.29504,
+      "val_loss": 4.09124,
+      "train_ppl": 73.335,
+      "val_ppl": 59.814,
+      "epoch_s": 18.52
+    },
+    {
+      "epoch": 4,
+      "train_loss": 4.04987,
+      "val_loss": 3.9174,
+      "train_ppl": 57.39,
+      "val_ppl": 50.27,
+      "epoch_s": 19.11
+    },
+    {
+      "epoch": 5,
+      "train_loss": 3.89395,
+      "val_loss": 3.82255,
+      "train_ppl": 49.104,
+      "val_ppl": 45.721,
+      "epoch_s": 22.01
+    },
+    {
+      "epoch": 6,
+      "train_loss": 3.80038,
+      "val_loss": 3.77484,
+      "train_ppl": 44.718,
+      "val_ppl": 43.591,
+      "epoch_s": 26.05
+    },
+    {
+      "epoch": 7,
+      "train_loss": 3.75062,
+      "val_loss": 3.75744,
+      "train_ppl": 42.547,
+      "val_ppl": 42.839,
+      "epoch_s": 19.92
+    },
+    {
+      "epoch": 8,
+      "train_loss": 3.73178,
+      "val_loss": 3.75421,
+      "train_ppl": 41.753,
+      "val_ppl": 42.7,
+      "epoch_s": 18.92
+    }
+  ]
+}

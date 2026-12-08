@@ -1,0 +1,16 @@
+{
+  "name": "rnn",
+  "params": 12856842,
+  "train_seconds": 340.59,
+  "best_epoch": 10,
+  "best_val_loss": 2.96878,
+  "src_vocab": 7882,
+  "tgt_vocab": 5898,
+  "bleu1": 56.528,
+  "bleu2": 42.434,
+  "bleu4": 26.271,
+  "rougeL": 63.64,
+  "bertscore_f1": 78.173,
+  "bertscore_precision": 79.597,
+  "bertscore_recall": 76.931
+}
