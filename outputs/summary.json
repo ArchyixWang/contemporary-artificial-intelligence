@@ -1,0 +1,26 @@
+[
+  {
+    "model": "baseline",
+    "test_acc": 0.7247,
+    "val_acc": 0.7338,
+    "parameters": 288298,
+    "train_seconds": 150.86,
+    "best_epoch": 8
+  },
+  {
+    "model": "improved",
+    "test_acc": 0.8372,
+    "val_acc": 0.8416,
+    "parameters": 288746,
+    "train_seconds": 959.66,
+    "best_epoch": 12
+  },
+  {
+    "model": "resnet18",
+    "test_acc": 0.9328,
+    "val_acc": 0.938,
+    "parameters": 11173962,
+    "train_seconds": 288.96,
+    "best_epoch": 5
+  }
+]
