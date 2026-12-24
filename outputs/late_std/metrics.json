@@ -1,0 +1,63 @@
+{
+  "accuracy": 0.75925,
+  "macro_f1": 0.627637,
+  "weighted_f1": 0.743101,
+  "per_class": {
+    "positive": {
+      "precision": 0.791745,
+      "recall": 0.883585,
+      "f1": 0.835147
+    },
+    "negative": {
+      "precision": 0.700594,
+      "recall": 0.692372,
+      "f1": 0.696459
+    },
+    "neutral": {
+      "precision": 0.647436,
+      "recall": 0.24105,
+      "f1": 0.351304
+    }
+  },
+  "confusion_matrix": [
+    [
+      2110,
+      243,
+      35
+    ],
+    [
+      347,
+      826,
+      20
+    ],
+    [
+      208,
+      110,
+      101
+    ]
+  ],
+  "fold_accuracy_mean": 0.75925,
+  "fold_accuracy_std": 0.013196,
+  "fold_accuracy": [
+    0.765,
+    0.74875,
+    0.7575,
+    0.74375,
+    0.78125
+  ],
+  "model": "late_std",
+  "config": {
+    "epochs": 60,
+    "batch_size": 128,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "dropout": 0.3,
+    "hidden_dim": 256,
+    "label_smoothing": 0.05,
+    "patience": 15,
+    "seed": 42,
+    "folds": 5,
+    "balanced": false,
+    "standardize": true
+  }
+}

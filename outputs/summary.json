@@ -1,0 +1,845 @@
+{
+  "dataset": {
+    "train": 4000,
+    "test": 511,
+    "label_counts": {
+      "positive": 2388,
+      "negative": 1193,
+      "neutral": 419
+    },
+    "text_length_mean": 91.38
+  },
+  "labels": [
+    "positive",
+    "negative",
+    "neutral"
+  ],
+  "config": {
+    "epochs": 60,
+    "folds": 5,
+    "seed": 42
+  },
+  "models": {
+    "concat": {
+      "accuracy": 0.757,
+      "macro_f1": 0.616475,
+      "weighted_f1": 0.738198,
+      "per_class": {
+        "positive": {
+          "precision": 0.783486,
+          "recall": 0.894054,
+          "f1": 0.835126
+        },
+        "negative": {
+          "precision": 0.707231,
+          "recall": 0.672255,
+          "f1": 0.6893
+        },
+        "neutral": {
+          "precision": 0.64539,
+          "recall": 0.217184,
+          "f1": 0.325
+        }
+      },
+      "confusion_matrix": [
+        [
+          2135,
+          230,
+          23
+        ],
+        [
+          364,
+          802,
+          27
+        ],
+        [
+          226,
+          102,
+          91
+        ]
+      ],
+      "fold_accuracy_mean": 0.757,
+      "fold_accuracy_std": 0.010416,
+      "fold_accuracy": [
+        0.7525,
+        0.765,
+        0.7575,
+        0.74,
+        0.77
+      ],
+      "model": "concat",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.35,
+        "hidden_dim": 512,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": false
+      }
+    },
+    "concat_balanced": {
+      "accuracy": 0.6705,
+      "macro_f1": 0.611385,
+      "weighted_f1": 0.69608,
+      "per_class": {
+        "positive": {
+          "precision": 0.891156,
+          "recall": 0.658291,
+          "f1": 0.757225
+        },
+        "negative": {
+          "precision": 0.659794,
+          "recall": 0.697402,
+          "f1": 0.678077
+        },
+        "neutral": {
+          "precision": 0.285128,
+          "recall": 0.663484,
+          "f1": 0.398852
+        }
+      },
+      "confusion_matrix": [
+        [
+          1572,
+          343,
+          473
+        ],
+        [
+          137,
+          832,
+          224
+        ],
+        [
+          55,
+          86,
+          278
+        ]
+      ],
+      "fold_accuracy_mean": 0.6705,
+      "fold_accuracy_std": 0.034547,
+      "fold_accuracy": [
+        0.67,
+        0.61375,
+        0.68875,
+        0.71875,
+        0.66125
+      ],
+      "model": "concat_balanced",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.35,
+        "hidden_dim": 512,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": true
+      }
+    },
+    "gated": {
+      "accuracy": 0.754,
+      "macro_f1": 0.630993,
+      "weighted_f1": 0.740847,
+      "per_class": {
+        "positive": {
+          "precision": 0.795116,
+          "recall": 0.872697,
+          "f1": 0.832102
+        },
+        "negative": {
+          "precision": 0.688552,
+          "recall": 0.685666,
+          "f1": 0.687106
+        },
+        "neutral": {
+          "precision": 0.596859,
+          "recall": 0.272076,
+          "f1": 0.37377
+        }
+      },
+      "confusion_matrix": [
+        [
+          2084,
+          258,
+          46
+        ],
+        [
+          344,
+          818,
+          31
+        ],
+        [
+          193,
+          112,
+          114
+        ]
+      ],
+      "fold_accuracy_mean": 0.754,
+      "fold_accuracy_std": 0.009533,
+      "fold_accuracy": [
+        0.7525,
+        0.75875,
+        0.75,
+        0.74,
+        0.76875
+      ],
+      "model": "gated",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.3,
+        "hidden_dim": 256,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": false
+      }
+    },
+    "gated_balanced": {
+      "accuracy": 0.68925,
+      "macro_f1": 0.621666,
+      "weighted_f1": 0.709113,
+      "per_class": {
+        "positive": {
+          "precision": 0.86807,
+          "recall": 0.708124,
+          "f1": 0.779982
+        },
+        "negative": {
+          "precision": 0.668609,
+          "recall": 0.673093,
+          "f1": 0.670844
+        },
+        "neutral": {
+          "precision": 0.309048,
+          "recall": 0.627685,
+          "f1": 0.414173
+        }
+      },
+      "confusion_matrix": [
+        [
+          1691,
+          320,
+          377
+        ],
+        [
+          179,
+          803,
+          211
+        ],
+        [
+          78,
+          78,
+          263
+        ]
+      ],
+      "fold_accuracy_mean": 0.68925,
+      "fold_accuracy_std": 0.018107,
+      "fold_accuracy": [
+        0.65375,
+        0.7,
+        0.69375,
+        0.695,
+        0.70375
+      ],
+      "model": "gated_balanced",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.3,
+        "hidden_dim": 256,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": true
+      }
+    },
+    "gated_std": {
+      "accuracy": 0.75225,
+      "macro_f1": 0.63046,
+      "weighted_f1": 0.73964,
+      "per_class": {
+        "positive": {
+          "precision": 0.794447,
+          "recall": 0.862647,
+          "f1": 0.827143
+        },
+        "negative": {
+          "precision": 0.688066,
+          "recall": 0.700754,
+          "f1": 0.694352
+        },
+        "neutral": {
+          "precision": 0.588542,
+          "recall": 0.26969,
+          "f1": 0.369885
+        }
+      },
+      "confusion_matrix": [
+        [
+          2060,
+          275,
+          53
+        ],
+        [
+          331,
+          836,
+          26
+        ],
+        [
+          202,
+          104,
+          113
+        ]
+      ],
+      "fold_accuracy_mean": 0.75225,
+      "fold_accuracy_std": 0.012,
+      "fold_accuracy": [
+        0.75,
+        0.7575,
+        0.7425,
+        0.73875,
+        0.7725
+      ],
+      "model": "gated_std",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.3,
+        "hidden_dim": 256,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": false,
+        "standardize": true
+      }
+    },
+    "image": {
+      "accuracy": 0.72475,
+      "macro_f1": 0.600017,
+      "weighted_f1": 0.711723,
+      "per_class": {
+        "positive": {
+          "precision": 0.770245,
+          "recall": 0.856365,
+          "f1": 0.811025
+        },
+        "negative": {
+          "precision": 0.659272,
+          "recall": 0.6228,
+          "f1": 0.640517
+        },
+        "neutral": {
+          "precision": 0.509174,
+          "recall": 0.264916,
+          "f1": 0.348509
+        }
+      },
+      "confusion_matrix": [
+        [
+          2045,
+          278,
+          65
+        ],
+        [
+          408,
+          743,
+          42
+        ],
+        [
+          202,
+          106,
+          111
+        ]
+      ],
+      "fold_accuracy_mean": 0.72475,
+      "fold_accuracy_std": 0.005385,
+      "fold_accuracy": [
+        0.7275,
+        0.72625,
+        0.72,
+        0.7175,
+        0.7325
+      ],
+      "model": "image",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.3,
+        "hidden_dim": 256,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": false
+      }
+    },
+    "interaction": {
+      "accuracy": 0.75125,
+      "macro_f1": 0.608553,
+      "weighted_f1": 0.731762,
+      "per_class": {
+        "positive": {
+          "precision": 0.772075,
+          "recall": 0.900754,
+          "f1": 0.831465
+        },
+        "negative": {
+          "precision": 0.721854,
+          "recall": 0.639564,
+          "f1": 0.678222
+        },
+        "neutral": {
+          "precision": 0.579618,
+          "recall": 0.217184,
+          "f1": 0.315972
+        }
+      },
+      "confusion_matrix": [
+        [
+          2151,
+          199,
+          38
+        ],
+        [
+          402,
+          763,
+          28
+        ],
+        [
+          233,
+          95,
+          91
+        ]
+      ],
+      "fold_accuracy_mean": 0.75125,
+      "fold_accuracy_std": 0.008732,
+      "fold_accuracy": [
+        0.7625,
+        0.74625,
+        0.7525,
+        0.7375,
+        0.7575
+      ],
+      "model": "interaction",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.3,
+        "hidden_dim": 256,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": false,
+        "standardize": false
+      }
+    },
+    "interaction_std": {
+      "accuracy": 0.7365,
+      "macro_f1": 0.581073,
+      "weighted_f1": 0.713165,
+      "per_class": {
+        "positive": {
+          "precision": 0.757295,
+          "recall": 0.891122,
+          "f1": 0.818776
+        },
+        "negative": {
+          "precision": 0.695531,
+          "recall": 0.626153,
+          "f1": 0.659021
+        },
+        "neutral": {
+          "precision": 0.612069,
+          "recall": 0.169451,
+          "f1": 0.265421
+        }
+      },
+      "confusion_matrix": [
+        [
+          2128,
+          233,
+          27
+        ],
+        [
+          428,
+          747,
+          18
+        ],
+        [
+          254,
+          94,
+          71
+        ]
+      ],
+      "fold_accuracy_mean": 0.7365,
+      "fold_accuracy_std": 0.017596,
+      "fold_accuracy": [
+        0.7475,
+        0.73,
+        0.72375,
+        0.71625,
+        0.765
+      ],
+      "model": "interaction_std",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.3,
+        "hidden_dim": 256,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": false,
+        "standardize": true
+      }
+    },
+    "late": {
+      "accuracy": 0.76125,
+      "macro_f1": 0.631514,
+      "weighted_f1": 0.745724,
+      "per_class": {
+        "positive": {
+          "precision": 0.795687,
+          "recall": 0.880653,
+          "f1": 0.836017
+        },
+        "negative": {
+          "precision": 0.69975,
+          "recall": 0.703269,
+          "f1": 0.701505
+        },
+        "neutral": {
+          "precision": 0.651899,
+          "recall": 0.245823,
+          "f1": 0.357019
+        }
+      },
+      "confusion_matrix": [
+        [
+          2103,
+          250,
+          35
+        ],
+        [
+          334,
+          839,
+          20
+        ],
+        [
+          206,
+          110,
+          103
+        ]
+      ],
+      "fold_accuracy_mean": 0.76125,
+      "fold_accuracy_std": 0.00965,
+      "fold_accuracy": [
+        0.75625,
+        0.7625,
+        0.75875,
+        0.75,
+        0.77875
+      ],
+      "model": "late",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.3,
+        "hidden_dim": 256,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": false
+      }
+    },
+    "late_512": {
+      "accuracy": 0.75225,
+      "macro_f1": 0.621539,
+      "weighted_f1": 0.738028,
+      "per_class": {
+        "positive": {
+          "precision": 0.793826,
+          "recall": 0.872278,
+          "f1": 0.831205
+        },
+        "negative": {
+          "precision": 0.691337,
+          "recall": 0.689019,
+          "f1": 0.690176
+        },
+        "neutral": {
+          "precision": 0.55615,
+          "recall": 0.24821,
+          "f1": 0.343234
+        }
+      },
+      "confusion_matrix": [
+        [
+          2083,
+          252,
+          53
+        ],
+        [
+          341,
+          822,
+          30
+        ],
+        [
+          200,
+          115,
+          104
+        ]
+      ],
+      "fold_accuracy_mean": 0.75225,
+      "fold_accuracy_std": 0.01144,
+      "fold_accuracy": [
+        0.7475,
+        0.76125,
+        0.7475,
+        0.73625,
+        0.76875
+      ],
+      "model": "late_512",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.4,
+        "hidden_dim": 512,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": false,
+        "standardize": false
+      }
+    },
+    "late_std": {
+      "accuracy": 0.75925,
+      "macro_f1": 0.627637,
+      "weighted_f1": 0.743101,
+      "per_class": {
+        "positive": {
+          "precision": 0.791745,
+          "recall": 0.883585,
+          "f1": 0.835147
+        },
+        "negative": {
+          "precision": 0.700594,
+          "recall": 0.692372,
+          "f1": 0.696459
+        },
+        "neutral": {
+          "precision": 0.647436,
+          "recall": 0.24105,
+          "f1": 0.351304
+        }
+      },
+      "confusion_matrix": [
+        [
+          2110,
+          243,
+          35
+        ],
+        [
+          347,
+          826,
+          20
+        ],
+        [
+          208,
+          110,
+          101
+        ]
+      ],
+      "fold_accuracy_mean": 0.75925,
+      "fold_accuracy_std": 0.013196,
+      "fold_accuracy": [
+        0.765,
+        0.74875,
+        0.7575,
+        0.74375,
+        0.78125
+      ],
+      "model": "late_std",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.3,
+        "hidden_dim": 256,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": false,
+        "standardize": true
+      }
+    },
+    "text_clean": {
+      "accuracy": 0.715,
+      "macro_f1": 0.577189,
+      "weighted_f1": 0.696832,
+      "per_class": {
+        "positive": {
+          "precision": 0.753333,
+          "recall": 0.851759,
+          "f1": 0.799528
+        },
+        "negative": {
+          "precision": 0.638005,
+          "recall": 0.621961,
+          "f1": 0.629881
+        },
+        "neutral": {
+          "precision": 0.613139,
+          "recall": 0.200477,
+          "f1": 0.302158
+        }
+      },
+      "confusion_matrix": [
+        [
+          2034,
+          320,
+          34
+        ],
+        [
+          432,
+          742,
+          19
+        ],
+        [
+          234,
+          101,
+          84
+        ]
+      ],
+      "fold_accuracy_mean": 0.715,
+      "fold_accuracy_std": 0.015411,
+      "fold_accuracy": [
+        0.7275,
+        0.71375,
+        0.69375,
+        0.70375,
+        0.73625
+      ],
+      "model": "text_clean",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.3,
+        "hidden_dim": 256,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": false,
+        "text_key": "train_text_clean",
+        "test_text_key": "test_text_clean"
+      }
+    },
+    "text_raw": {
+      "accuracy": 0.71775,
+      "macro_f1": 0.581808,
+      "weighted_f1": 0.69931,
+      "per_class": {
+        "positive": {
+          "precision": 0.753954,
+          "recall": 0.858459,
+          "f1": 0.80282
+        },
+        "negative": {
+          "precision": 0.638816,
+          "recall": 0.615256,
+          "f1": 0.626815
+        },
+        "neutral": {
+          "precision": 0.659091,
+          "recall": 0.207637,
+          "f1": 0.315789
+        }
+      },
+      "confusion_matrix": [
+        [
+          2050,
+          310,
+          28
+        ],
+        [
+          442,
+          734,
+          17
+        ],
+        [
+          227,
+          105,
+          87
+        ]
+      ],
+      "fold_accuracy_mean": 0.71775,
+      "fold_accuracy_std": 0.009598,
+      "fold_accuracy": [
+        0.73125,
+        0.70875,
+        0.71125,
+        0.71,
+        0.7275
+      ],
+      "model": "text_raw",
+      "config": {
+        "epochs": 60,
+        "batch_size": 128,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "dropout": 0.3,
+        "hidden_dim": 256,
+        "label_smoothing": 0.05,
+        "patience": 15,
+        "seed": 42,
+        "folds": 5,
+        "balanced": false,
+        "text_key": "train_text_raw",
+        "test_text_key": "test_text_raw"
+      }
+    }
+  },
+  "final_model": "late",
+  "test_label_counts": {
+    "positive": 327,
+    "negative": 164,
+    "neutral": 20
+  }
+}
